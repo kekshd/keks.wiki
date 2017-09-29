@@ -15,7 +15,7 @@ B. Migrate Procedure
    - add/update .ruby-gemset file
    - rvm gemset list
    - bundle install
-3. Chanes rails version and others if necessary (eg ruby, gems)
+3. Change rails version and others if necessary (eg ruby, gems)
    - bundle update
 4. Fix errors, run tests
 5. Commit changes, push
